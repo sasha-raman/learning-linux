@@ -1,0 +1,8 @@
+/bin/bash
+
+type echo
+which uptime
+whatis mkdir
+man mv
+apropos calendar
+help history
