@@ -1,0 +1,5 @@
+Apples are red.
+Penguins can swim.
+Tigers are felines.
+Grass is green.
+Swimming is a sport.
