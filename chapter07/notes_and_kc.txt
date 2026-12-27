@@ -1,0 +1,11 @@
+passwd to change root user password
+su root to change to root in the same directory
+su - root to change to root user in root directory
+su user to change to user in root directory
+su - user to change to user in home directory
+can also use su - instead of su - root
+
+KC
+Root user is the most powerful linux user.
+su without specifying a user will switch you to the home user in the directory you were in.
+passwd to change.
