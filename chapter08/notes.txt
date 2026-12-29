@@ -1,0 +1,12 @@
+/etc/passwd stores all users
+to add a new user you must become root first
+to add user: useradd - m username
+automatically adds new home directory
+can set a password with passwd username
+can add with comment, userid, and default shell with useradd -m -u userid "comment" -s default shell
+usermod - s username to change default shell
+usermod - u username to change userid
+change /etc/skel to add files for all users created after
+change /etc/default/useradd to change default shell for all users created after
+userdel username to delete user
+userdel -r username to delete user and user's home directory
